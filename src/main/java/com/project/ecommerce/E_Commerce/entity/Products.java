@@ -27,6 +27,11 @@ public class Products {
     private Integer price;
 
     private LocalDate releaseDate;
+
+    private String imageName;
+    private String imageType;
+    @Lob
+    private byte[] image;
 }
 
 
